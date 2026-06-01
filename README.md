@@ -1,34 +1,39 @@
-# MERN Real-Time Chat (Website)
+# MERN Real-Time Chat Application
 
-A minimal, production-ready scaffold for a real-time chat **website** using:
-- **MongoDB + Mongoose**
-- **Express + Socket.io**
-- **React (Vite) + socket.io-client**
-- **JWT auth**
-- Optional **Cloudinary** for media upload
+A real-time chat application built using:
 
-## Quick Start
+- React (Vite)
+- Node.js
+- Express.js
+- MongoDB
+- Socket.IO
+- JWT Authentication
 
-### 1) Backend
-```bash
+## Project Contributors
+- Sai Lavanya - PES1UG24CS214
+- Jiya Datta Banik - PES1UG24CS202
+- Janhavi Ramakrishnan - PES1UG24CS198
+
+## Features
+
+- User registration and login
+- JWT authentication
+- One-to-one messaging
+- Real-time message updates
+- Online user presence
+- Conversation history
+- Responsive chat UI
+
+## Installation
+
+### Client
+
+cd client
+npm install
+npm run dev
+
+### Server
+
 cd server
-cp .env.example .env   # fill MONGO_URI, JWT_SECRET, CLIENT_ORIGIN
 npm install
 npm run dev
-```
-
-### 2) Frontend
-```bash
-cd ../client
-cp .env.example .env   # set VITE_API_BASE and VITE_SOCKET_URL
-npm install
-npm run dev
-```
-
-Open the client at http://localhost:5173 and register a user.
-
-## Notes
-- CORS is restricted to CLIENT_ORIGIN in `.env`.
-- Socket.io uses the same origin in `VITE_SOCKET_URL`.
-- Media uploads default to data URLs in dev. Set `USE_CLOUDINARY=true` and Cloudinary creds to store files.
-- This scaffold includes DM creation button (creates a personal DM for testing). Extend per your UX.
